@@ -131,7 +131,7 @@ function App() {
         <div className="brand-lockup">
           <span className="brand-mark">dl</span>
           <div>
-            <h1>DreamLab Catering OS</h1>
+            <h1>DreamLab AI Catering OS</h1>
             <p>{primary.menu.title}</p>
           </div>
         </div>

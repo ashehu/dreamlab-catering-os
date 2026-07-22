@@ -1,4 +1,4 @@
-# DreamLab Catering OS MVP
+# DreamLab AI Catering OS MVP
 
 AI-native luxury catering operations prototype for DreamLab's private aviation,
 yacht, cruise, and villa catering workflows.
