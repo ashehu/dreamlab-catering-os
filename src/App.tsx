@@ -21,7 +21,6 @@ import {
   Users,
   Utensils,
 } from 'lucide-react'
-import './App.css'
 import {
   budgetTierOptions,
   chefs,
