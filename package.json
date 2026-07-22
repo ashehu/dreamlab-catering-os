@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vinext dev",
     "build": "tsc -b && vinext build && node scripts/prepare-sites-build.mjs",
+    "build:pages": "tsc -b && vite build --mode pages --base /dreamlab-catering-os/ --outDir dist-pages",
     "lint": "oxlint",
     "test": "vitest run",
     "preview": "vinext start"

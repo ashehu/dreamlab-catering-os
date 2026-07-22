@@ -6,7 +6,7 @@ import vinext from 'vinext'
 // https://vite.dev/config/
 export default defineConfig(({ mode }) => ({
   plugins:
-    mode === 'test'
+    mode === 'test' || mode === 'pages'
       ? [react()]
       : [
           vinext(),
